@@ -1,0 +1,25 @@
+package {
+    default_applicable_licenses: ["external_cairo_license"],
+}
+
+license {
+    name: "external_cairo_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-LGPL-2.1",
+    ],
+    license_text: [
+        "LICENSE",
+    ],
+}
+
+cc_library_headers {
+    name: "cairo_headers",
+    visibility: [
+        "//external/igt-gpu-tools",
+        "//external/cairo",
+    ],
+    export_include_dirs: [
+        "src",
+    ],
+}
