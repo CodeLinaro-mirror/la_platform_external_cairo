@@ -12,7 +12,7 @@ third_party {
   identifier {
     type: "Git"
     value: "https://gitlab.freedesktop.org/cairo/cairo"
-    version: "7f3ad250e06b422010635abefb5e58eb1d8af4c1"
+    version: "4541e0cd3a751b85e52e2a83d02ac6145a5efa85"
     closest_version: "1.18.4"
     primary_source: true
   }
